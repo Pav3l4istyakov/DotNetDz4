@@ -1,0 +1,44 @@
+﻿<Window x:Class="DotNetDz4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DotNetDz4"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Border BorderThickness="1" Grid.Column="0">
+            <Grid Margin="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <ListBox x:Name="phonesListBox" DisplayMemberPath="Title" SelectedValuePath="Id" Margin="10"/>
+                <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="10">
+                    <Button x:Name="addPhoneBtn" Click="AddPhone_Click" Margin="10">
+                        <Image Source="Images/Add.png" Height="24" Width="24"/>
+                    </Button>
+                    <Button x:Name="removePhoneBtn" Click="RemovePhone_Click" Margin="10">
+                        <Image Source="Images/Remove.png" Height="24" Width="24"/>
+                    </Button>
+                    <Button x:Name="editPhoneBtn" Click="EditPhone_Click" Margin="10">
+                        <Image Source="Images/Edit.png" Height="24" Width="24"/>
+                    </Button>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <Border BorderThickness="1" Grid.Column="1">
+            <StackPanel Margin="10">
+                <ComboBox x:Name="companiesComboBox" DisplayMemberPath="Title" SelectedValuePath="Id" Margin="10"/>
+                <TextBox x:Name="titleTextBox" Margin="10"/>
+                <TextBox x:Name="priceTextBox" Margin="10"/>
+                <Button x:Name="saveChangesBtn" Content="Сохранить" Click="SaveChanges_Click" Margin="10" Visibility="Hidden"/>
+                <Button x:Name="cancelChangesBtn" Content="Отменить" Click="CancelChanges_Click" Margin="10" Visibility="Hidden"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
