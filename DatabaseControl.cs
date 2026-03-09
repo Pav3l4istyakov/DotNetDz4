@@ -31,14 +31,14 @@ namespace DotNetDz4
         {
             using (var context = new AppDbContext())
             {
-                var existingPhone = context.Phones.FirstOrDefault(p => p.Id == id);
-                if (existingPhone == null)
+                var ExistingPhone = context.Phones.FirstOrDefault(p => p.Id == id);
+                if (ExistingPhone == null)
                   
                  return false;
 
-                existingPhone.Title = updatedPhone.Title;
-                existingPhone.CompanyId = updatedPhone.CompanyId;
-                existingPhone.Price = updatedPhone.Price;
+                ExistingPhone.Title = updatedPhone.Title;
+                ExistingPhone.CompanyId = updatedPhone.CompanyId;
+                ExistingPhone.Price = updatedPhone.Price;
                 context.SaveChanges();
                 return true;
             }

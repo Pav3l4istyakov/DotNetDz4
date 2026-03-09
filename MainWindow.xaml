@@ -19,10 +19,10 @@
                 </Grid.RowDefinitions>
                 <ListBox x:Name="phonesListBox" DisplayMemberPath="Title" SelectedValuePath="Id" Margin="10"/>
                 <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="10">
-                    <Button x:Name="addPhoneBtn" Click="AddPhone_Click" Margin="10">
+                    <Button x:Name="addPhoneButton" Click="AddPhone_Click" Margin="10">
                         <Image Source="Images/Add.png" Height="24" Width="24"/>
                     </Button>
-                    <Button x:Name="removePhoneBtn" Click="RemovePhone_Click" Margin="10">
+                    <Button x:Name="removePhoneButton" Click="RemovePhone_Click" Margin="10">
                         <Image Source="Images/Remove.png" Height="24" Width="24"/>
                     </Button>
                     <Button x:Name="editPhoneBtn" Click="EditPhone_Click" Margin="10">
