@@ -84,8 +84,8 @@ namespace DotNetDz4
             priceTextBox.Text = selectedPhone.Price.ToString();
             companiesComboBox.SelectedValue = selectedPhone.CompanyId;
 
-            saveChangesBtn.Visibility = Visibility.Visible;
-            cancelChangesBtn.Visibility = Visibility.Visible;
+            saveChangesButton.Visibility = Visibility.Visible;
+            cancelChangesButton.Visibility = Visibility.Visible;
         }
 
         private void SaveChanges_Click(object sender, RoutedEventArgs e)
@@ -111,14 +111,14 @@ namespace DotNetDz4
                 MessageBox.Show("Ошибка при сохранении изменений.");
             }
 
-            saveChangesBtn.Visibility = Visibility.Hidden;
-            cancelChangesBtn.Visibility = Visibility.Hidden;
+            saveChangesButton.Visibility = Visibility.Hidden;
+            cancelChangesButton.Visibility = Visibility.Hidden;
         }
 
         private void CancelChanges_Click(object sender, RoutedEventArgs e)
         {
-            saveChangesBtn.Visibility = Visibility.Hidden;
-            cancelChangesBtn.Visibility = Visibility.Hidden;
+            saveChangesButton.Visibility = Visibility.Hidden;
+            cancelChangesButton.Visibility = Visibility.Hidden;
         }
     }
 }

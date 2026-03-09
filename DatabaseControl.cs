@@ -32,7 +32,9 @@ namespace DotNetDz4
             using (var context = new AppDbContext())
             {
                 var existingPhone = context.Phones.FirstOrDefault(p => p.Id == id);
-                if (existingPhone == null) return false;
+                if (existingPhone == null)
+                  
+                 return false;
 
                 existingPhone.Title = updatedPhone.Title;
                 existingPhone.CompanyId = updatedPhone.CompanyId;

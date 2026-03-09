@@ -12,6 +12,6 @@ namespace DotNetDz4
         public string Title { get; set; }
         public string CEO { get; set; }
         public decimal Capital { get; set; }
-        public ICollection<Phone> Phones { get; set; }
+        public List<Phone> Phones { get; set; }
     }
 }

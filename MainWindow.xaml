@@ -36,8 +36,8 @@
                 <ComboBox x:Name="companiesComboBox" DisplayMemberPath="Title" SelectedValuePath="Id" Margin="10"/>
                 <TextBox x:Name="titleTextBox" Margin="10"/>
                 <TextBox x:Name="priceTextBox" Margin="10"/>
-                <Button x:Name="saveChangesBtn" Content="Сохранить" Click="SaveChanges_Click" Margin="10" Visibility="Hidden"/>
-                <Button x:Name="cancelChangesBtn" Content="Отменить" Click="CancelChanges_Click" Margin="10" Visibility="Hidden"/>
+                <Button x:Name="saveChangesButton" Content="Сохранить" Click="SaveChanges_Click" Margin="10" Visibility="Hidden"/>
+                <Button x:Name="cancelChangesButton" Content="Отменить" Click="CancelChanges_Click" Margin="10" Visibility="Hidden"/>
             </StackPanel>
         </Border>
     </Grid>
